@@ -57,7 +57,7 @@ QR_Decomposition(a)
 ```
 
 ## Output
-```
+
 <img width="1427" height="947" alt="image" src="https://github.com/user-attachments/assets/dd7186d7-080c-46dd-9669-e1f3f1906a9a" />
 
 ```
